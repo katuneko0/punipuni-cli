@@ -1,0 +1,17 @@
+{
+  "appVer": "4.179.0",
+  "osType": 1,
+  "deviceId": "d-...",
+  "deviceName": "iPhone14,5",
+  "modelName": "iPhone",
+  "osVersion": "16.3",
+  "batteryInfo": {"level": 56, "state": 2, "technology": "", "temperature": 0, "voltage": 0},
+  "appGuardDeviceId": "...",
+  "udkeySignature": "...",
+  "level5UserId": "g-...",
+  "gdkeySignature": "...",
+  "signNonce": "...",
+  "signTimestamp": 0,
+  "activeDeckId": 1,
+  "userId": "0"
+}
